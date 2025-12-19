@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Festive&family=Playwrite+ES:wght@100..400&family=Ubuntu:ital@0;1&display=swap');
+*{
+   font-family: "Ubuntu", sans-serif;
+   
+}
+body{
+    background: linear-gradient(to right,rgb(5, 5, 108), black );
+    height: 100vh; 
+   
+    gap: 20px;
+}
+.seas{
+    position: relative;
+    
+    
+}
+.title{
+   color: white;
+    display: inline;
+    font-size: 20px;
+     display: grid;
+     grid-template-columns: repeat(4, 1fr); /* 3 per row  and 1fr fraction so the area between them is equal*/
+}
+.description{
+    color: white;
+    margin-top: 10px;
+    padding-left: 20px;
+    width:8cm;
+    height: 3cm;
+    background: rgba(253, 252, 252, 0.44);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+     
+}
+p{
+    padding-top: 25px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+hr{
+    color: white;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+img{
+   
+    display: flex;
+    
+   margin-top: 0px;
+   margin-bottom: 0px;
+    width: 300px;
+    height: 450px;
+    border-radius: 13px;
+}
+

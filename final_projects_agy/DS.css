@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Festive&family=Playwrite+ES:wght@100..400&family=Ubuntu:ital@0;1&display=swap');
+*{
+   font-family: "Ubuntu", sans-serif;
+   padding: 0;
+   margin: 0;
+}
+a{
+   color: white;
+   text-decoration: none;    /*to remove all links lines*/
+}
+body{
+    background: linear-gradient(to right,rgb(5, 5, 108), black );
+    height: 100vh; /*vh viewport height = the window screen*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container{
+   background-image: /* you can combine between gradiant and image for the background*/
+    linear-gradient(to right,rgba(5, 5, 108, 0.622) 30%, rgba(0, 0, 0, 0.342)),
+    url(img/kimetsu-no-yaiba-pictures-ekypmhesa3ghjw9r.jpg)
+    ;
+   
+    width: 100%;
+    height: 640px;
+}
+.container:hover{
+   background-image: 
+    linear-gradient(to right,rgba(5, 5, 108, 0.553)26% , transparent),
+   url(img/kimetsu-no-yaiba-pictures-ekypmhesa3ghjw9r.jpg)
+    ;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px
+
+}
+.logo{
+    
+    font-size: 30px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+ul{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content:space-evenly;
+
+}
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover{
+    border-bottom-color:  white;
+}
+.content{
+   color: white;
+    width: 70%;
+    margin-top:10%;
+    padding: 30px;
+}
+.content h2{
+   
+    font-size: 90px;
+    text-decoration: uppercase;
+}
+.content p{
+letter-spacing: 2px;
+width: 580px;
+padding: 20px 0px;
+}
+.content button{
+    width: 120px;
+    font-size: 20px;
+    padding:6px 10px;
+    border-radius: 15px;
+    border: 2px solid;
+    cursor: pointer;
+}
+.content button:hover{
+    background-color: transparent;
+    border-color: white ;
+    color: white;
+}
+h1{
+    color: rgb(248, 245, 245);
+    position: relative;
+    margin-top: 0px;
+    top:-300px;
+    left: 600px;
+    text-align: center;
+    text-transform: uppercase;
+}
+h3{ display: inline;
+   
+    width: 250px;
+    height: 390px;
+    border-radius: 25px;
+    align-items: center;
+}
+.charc{
+    width:500px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 per row  and 1fr fraction so the area between them is equal*/
+    gap: 10px;
+    padding-right: 720px;
+    margin-top: 360px;
+    text-align: center;
+   
+}
+.cards{
+    margin: 30px; /*without this the grid won't work appropriately*/
+    padding: 10px;
+    border: solid 4px rgba(255, 255, 255, 0.938);
+    box-shadow: 7px 7px 5px rgba(255, 255, 255, 0.493);
+}
+/* i used an id wich is the name of the character to identify it */
+#tanjiro{
+ background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.371)),
+    url(img/images.jpg);
+    background-size: cover;
+    background-position: right;
+}
+#tanjiro:hover{
+    background-image: 
+  linear-gradient(transparent),
+   url(img/images.jpg);
+    color: white;
+    box-shadow: 7px 7px 8px rgb(216, 11, 11), -7px -7px 8px rgb(216, 11, 11);
+    font-size: 25px;
+    border-color: rgb(214, 5, 5);
+}
+#nezuko{
+ background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.371)),
+   url(img/6c926b58a8a930d1ae642be7b4773006.jpg);
+    background-size: cover;
+    background-position: left;
+}
+#nezuko:hover{
+    background-image: 
+  linear-gradient(transparent),
+    url(img/6c926b58a8a930d1ae642be7b4773006.jpg);
+    color: white;
+    box-shadow: 7px 7px 8px rgb(238, 14, 137), -7px -7px 8px rgb(238, 14, 137);
+    font-size: 25px;
+    border-color: rgb(238, 14, 137);
+}
+#zenitsu{
+ background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.371)),
+   url(img/zenitsu.jpg);
+    background-size: cover;
+    background-position: right;
+}
+#zenitsu:hover{
+    background-image: 
+  linear-gradient(transparent),
+   url(img/zenitsu.jpg);
+    color: white;
+    box-shadow: 7px 7px 8px rgb(245, 154, 8), -7px -7px 8px rgb(245, 154, 8);
+    font-size: 25px;
+    border-color: rgb(245, 154, 8);
+}
+#inosuke{
+ background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.371)),
+   url(img/inoske.jpg);
+    background-size: cover;
+    background-position: right;
+}
+#inosuke:hover{
+    background-image: 
+  linear-gradient(transparent),
+  url(img/inoske.jpg);
+    color: white;
+    box-shadow: 7px 7px 8px rgb(171, 184, 196), -7px -7px 8px rgb(171, 184, 196);
+    font-size: 25px;
+    border-color: rgb(171, 184, 196);
+}
+#giyo{
+ background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.371)),
+   url(img/gio.jpg);
+    background-size: cover;
+    background-position: right;
+}
+#giyo:hover{
+    background-image: 
+  linear-gradient(transparent),
+   url(img/gio.jpg);
+    color: white;
+    box-shadow: 7px 7px 8px rgb(55, 164, 253), -7px -7px 8px rgb(55, 164, 253);
+    font-size: 25px;
+    border-color: rgb(55, 164, 253);
+}
+#rengoku{
+ background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.371)),
+   url(img/ringoku.jpg);
+    background-size: cover;
+    background-position: right;
+}
+#rengoku:hover{
+    background-image: 
+  linear-gradient(transparent),
+   url(img/ringoku.jpg);
+    color: white;
+    box-shadow: 7px 7px 8px rgb(210, 8, 18), -7px -7px 8px rgb(210, 8, 18);
+    font-size: 25px;
+    border-color: rgb(210, 8, 18);
+}
